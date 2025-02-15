@@ -1,0 +1,80 @@
+usuarios: hay 2 tipos, client y owner
+    - se debe saber nombre,email,telefono.
+    - para publicar se debe estar registrado.
+    - para reservar se debe estar registrado.
+
+publicacion:
+    - tipo de inmueble ( habientacion,casa,etc)
+    - pais
+    - ciudad
+    - direccion
+    - servicios
+    - capacidad
+    - precio
+    - horario check-in y check-out
+
+busquedas: 
+    - ciudad de alquiler (obligatorio)
+    - fecha de entrada (obligatorio)
+    - fecha de salida   (obligatorio)
+    - cantidad de personas
+    - precio minimo y maximo
+
+ranking: 
+    3 formas de ejecutar ranking:
+        - de inquilino a inmueble
+        - de inquilino a dueno
+        - de dueno a inquilino
+
+    + se rankea por medio de categorias donde cada tipo tiene las suyas creadas por el admin.
+    + solo se puede rankear una vez terminada la reserva.(check out)
+    + se debe calcular un promedio.
+
+visualizacion de una propiedad:
+    - datos
+    - comentarios
+    - puntaje total y por categorias
+
+visualizacion de un dueno:
+    - puntaje de otros usuarios y promedio
+    - informacion operatoria con el sitio. 
+        -- veces que alquilo ese inmueble
+        -- veces que alquilo inmuebles y que inmuebles.
+
+ejecucion de reserva:
+    2 fases:
+        - inquilino solicita una reserva
+        - el dueno la acepta o rechaza
+        - si acepta, se crea una reserva en la base de datos
+        + durante una solicitud de reserva la misma puede ser aceptada o rechazada.
+
+administracion de reservas para inquilinos:
+ visualizacion:
+    + se puede ver todas las reservas de un inquilino
+    + se puede ver reservas futuras
+    + se puede ver reservas por ciudad
+    + ver ciudad en las que reservo.
+ operativa:
+    + se debe poder cancelar una reserva
+
+administracion del sitio:
+    dar de alta categorias para rankear inmuebles,duenos y inquilinos.
+    dar de alta tipos de inmuebles
+    dar de alta servicios de los inmuebles
+    dar estadisticas y gestion de reservas duenos etc.
+
+
+EN RESUMEN LAS FUNCIONALIDADES REQUERIDAS SON:
+
+    + poder publicar una propiedad
+    + poder buscar una propiedad
+    + poder registrarse en la plataforma para publicar y reservar 
+    + poder reservar una propiedad como inquilino
+    + poder aceptar o rechazar una reserva como dueno
+    + poder visualizar todas las reservas de un inquilino
+    + poder visualizar todas las reservas futuras
+    + poder visualizar todas las reservas por ciudad
+    + poder visualizar informacion de un dueno
+    + poder cancelar una reserva como inquilino
+    + poder dar de alta categorias para rankear inmuebles,duenos y inquilinos como admin.
+    
