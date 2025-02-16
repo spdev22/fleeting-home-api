@@ -1,0 +1,23 @@
+
+// Publicate a property
+POST http://localhost:3000/publications
+Content-Type: application/json
+
+{
+    "type": "HOUSE",
+    "country": "AR",
+    "city": "Buenos Aires",
+    "address": "Pampa 1340",
+    "services": ["TV", "WIFI", "TV"],
+    "capacity": 2,
+    "price":-20,
+    "checkIn": "2019-01-01",
+    "checkOut": "2019-01-02"
+}
+###
+// Get all properties
+GET http://localhost:3000/publications
+###
+// Get a property by id
+@id = 1
+ GET http://localhost:3000/publications/{{id}}
