@@ -1,0 +1,42 @@
+
+### ##########################################################
+// Try reserving a property
+
+// precondition: 
+//    - user is logged in
+//    - property is available
+//    - client is not owner of the property
+//    - publicationId is an existing property
+    
+// get all reservations from an user 
+GET http://localhost:3000/reservations
+
+##################################################################
+// get all future reservations from an user  //
+GET http://localhost:3000/reservations?future
+################################################################
+// create a reservation 
+POST http://localhost:3000/reservations
+Content-Type: application/json
+
+{
+    "clientId": 0,
+    "propertyId": 0,
+    "fromDate": "2026-10-05",
+    "toDate": "2026-10-10"
+}
+
+################################################################
+@id = 1
+// As owner accept or reject a reservation
+
+// precondition:
+//    - user is registred
+//    - user is owner of property
+
+PUT http://localhost:3000/reservations/{{id}}
+Content-Type: application/json
+
+{
+    "action": "ACCEPT"
+}

@@ -1,0 +1,31 @@
+// Publicate a property
+POST http://localhost:3000/properties
+Content-Type: application/json
+
+{
+    "ownerId": 1,
+    "type": "HOUSE",
+    "country": "AR",
+    "city": "BA",
+    "address": "Pampa 1340",
+    "services": ["TV", "WIFI", "TV"],
+    "capacity": 2,
+    "price":1200,
+    "checkIn": "2019-01-01",
+    "checkOut": "2019-01-02"
+}
+##############################################################
+
+// Get all properties
+GET http://localhost:3000/properties
+
+###################################################################
+
+// Get a property by id
+@id = 1
+GET http://localhost:3000/properties/{{id}}
+
+###
+
+// Search properties with filters
+GET http://localhost:3000/properties?city=BAcapacity=2&priceMin=1000

@@ -1,11 +1,7 @@
-const propertyTypes = require('./propertyTypes');
-
-class Publication {
-    static id = 0;
-
-    constructor(type = propertyTypes.HOUSE, country, city, address, services, capacity, price, checkIn, checkOut) {
+class PublicatePropertyRequest {
+    constructor(ownerId, type, country, city, address, services, capacity, price, checkIn, checkOut) {
+        this.ownerId = ownerId;
         this.type = type;
-        this.id = Publication.id++;
         this.country = country;
         this.city = city;
         this.address = address;
@@ -15,7 +11,6 @@ class Publication {
         this.checkIn = checkIn;
         this.checkOut = checkOut;
     }
-
 }
 
-module.exports = Publication;
+module.exports = PublicatePropertyRequest;

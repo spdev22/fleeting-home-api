@@ -12,7 +12,7 @@ const isValidCheckOutDate = (value, { req }) => {
     return true;
 }
 
-const validateCreatePublication = [
+const validateCreateProperty = [
     check('type').isIn(['HOUSE', 'DEPARTMENT', 'ROOM', 'BARBECUE']),
     check('country').exists().not().isEmpty().isString(),
     check('city').exists().not().isEmpty().isString(),
@@ -32,4 +32,4 @@ const validateCreatePublication = [
     }
 ];
 
-module.exports = { validateCreatePublication };
+module.exports = { validateCreateProperty };

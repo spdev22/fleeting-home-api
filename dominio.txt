@@ -3,8 +3,8 @@ usuarios: hay 2 tipos, client y owner
     - para publicar se debe estar registrado.
     - para reservar se debe estar registrado.
 
-publicacion:
-    - tipo de inmueble ( habientacion,casa,etc)
+propiedad:
+    - tipo de inmueble ( habitacion,casa,etc)
     - pais
     - ciudad
     - direccion
@@ -50,8 +50,8 @@ ejecucion de reserva:
 
 administracion de reservas para inquilinos:
  visualizacion:
-    + se puede ver todas las reservas de un inquilino
-    + se puede ver reservas futuras
+    + se puede ver todas las reservas 
+    + se puede ver reservas futuras 
     + se puede ver reservas por ciudad
     + ver ciudad en las que reservo.
  operativa:
@@ -63,19 +63,19 @@ administracion del sitio:
     dar de alta servicios de los inmuebles
     dar estadisticas y gestion de reservas duenos etc.
 
-
+  
 EN RESUMEN LAS FUNCIONALIDADES REQUERIDAS SON:
 
-    + poder publicar una propiedad
-    + poder buscar una propiedad  
+    + poder publicar una propiedad POST /publications
+    + poder buscar una propiedad GET  
     /properties?city=madrid&checkIn=2019-01-01&checkOut=2019-01-02&capacity=2&priceMin=1000&priceMax=2000
-    + poder registrarse en la plataforma para publicar y reservar
-    + poder reservar una propiedad como inquilin
-    + poder aceptar o rechazar una reserva como dueno
-    + poder visualizar todas las reservas de un inquilino
-    + poder visualizar todas las reservas futuras
-    + poder visualizar todas las reservas por ciudad
-    + poder visualizar informacion de un dueno
-    + poder cancelar una reserva como inquilino
-    + poder dar de alta categorias para rankear inmuebles,duenos y inquilinos como admin.
-
+    - poder registrarse en la plataforma para publicar y reservar
+    + poder reservar una propiedad como inquilino post /reservations 
+    + poder aceptar o rechazar una reserva como dueno put /reservations/{id}
+    +- poder visualizar todas las reservas de un inquilino get /reservations 
+    +- poder visualizar todas las reservas futuras /reservations?future=true 
+    + poder visualizar todas las reservas por ciudad /reservations?city=madrid
+    + poder visualizar informacion de un dueno /user/{id}
+    + poder cancelar una reserva como inquilino put /reservations/{id}
+    + poder dar de alta categorias para rankear inmuebles,duenos y inquilinos como admin. 
+    post /categories
