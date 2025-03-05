@@ -1,4 +1,4 @@
-class PublicatePropertyResponse {
+class PropertyResponse {
     constructor(propertyId, ownerId, type, country, city, address, services, capacity, price, checkIn, checkOut) {
         this.propertyId = propertyId;
         this.ownerId = ownerId;
@@ -14,4 +14,4 @@ class PublicatePropertyResponse {
     }
 }
 
-module.exports = PublicatePropertyResponse;
+module.exports = PropertyResponse;

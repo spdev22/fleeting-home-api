@@ -20,21 +20,20 @@ POST http://localhost:3000/reservations
 Content-Type: application/json
 
 {
-    "clientId": 0,
-    "propertyId": 0,
+    "propertyId":"4a7440ec-78fc-4461-a3ec-7675cecc6457",
     "fromDate": "2026-10-05",
     "toDate": "2026-10-10"
 }
 
 ################################################################
-@id = 1
+@id=8f5fc201-90a4-4f9e-bda0-3cdf64f5e28e
 // As owner accept or reject a reservation
 
 // precondition:
 //    - user is registred
 //    - user is owner of property
 
-PUT http://localhost:3000/reservations/{{id}}
+PUT http://localhost:3000/reservations/f190f186-2c04-4b83-a25d-f191d0d92295
 Content-Type: application/json
 
 {

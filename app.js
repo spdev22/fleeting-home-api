@@ -3,9 +3,9 @@ var express = require('express');
 var path = require('path');
 var logger = require('morgan');
 
-var propertiesRouter = require('./routes/properties');
-var reservationsRouter = require('./routes/reservations');
-var usersRouter = require('./routes/users');
+var propertiesRouter = require('./v0/routes/propertyRoutes');
+var reservationsRouter = require('./v0/routes/reservationRoutes');
+var usersRouter = require('./v0/routes/userRoutes');
 var app = express();
 
 // view engine setup

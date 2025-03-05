@@ -1,4 +1,4 @@
-const propertyTypes = require('./propertyTypes');
+const propertyTypes = require('./PropertyTypes');
 
 class Property {
     static id = 0;
@@ -15,16 +15,6 @@ class Property {
         this.price = price;
         this.checkIn = checkIn;
         this.checkOut = checkOut;
-        this.reservations = [];
-    }
-
-    isRentedBetween(fromDate, toDate) {
-        return this.reservations.some(reservation => fromDate < reservation.toDate && toDate > reservation.fromDate);
-    }
-
-
-    addReservation(reservation) {
-        this.reservations.push(reservation);
     }
 
 }

@@ -3,7 +3,6 @@ POST http://localhost:3000/properties
 Content-Type: application/json
 
 {
-    "ownerId": 1,
     "type": "HOUSE",
     "country": "AR",
     "city": "BA",
@@ -22,7 +21,7 @@ GET http://localhost:3000/properties
 ###################################################################
 
 // Get a property by id
-@id = 1
+@id = 4a7440ec-78fc-4461-a3ec-7675cecc6457
 GET http://localhost:3000/properties/{{id}}
 
 ###

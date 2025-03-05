@@ -1,0 +1,168 @@
+{
+  "properties": [
+    {
+      "id": "4a7440ec-78fc-4461-a3ec-7675cecc6457",
+      "owner": {
+        "id": "7cf47202-3191-478e-b66b-e862ea374649",
+        "name": "Eduardo",
+        "email": "eduardo@gmail.com",
+        "isOwner": false,
+        "createdAt": "2025-03-04",
+        "updatedAt": "2025-03-04"
+      },
+      "type": "HOUSE",
+      "country": "AR",
+      "city": "BA",
+      "address": "Pampa 1340",
+      "services": [
+        "TV",
+        "WIFI",
+        "TV"
+      ],
+      "capacity": 2,
+      "price": 1200,
+      "checkIn": "2019-01-01",
+      "checkOut": "2019-01-02"
+    },
+    {
+      "id": "991059db-ac51-4b32-8321-f72d2f06788f",
+      "owner": {
+        "id": "7cf47202-3191-478e-b66b-e862ea374649",
+        "name": "Eduardo",
+        "email": "eduardo@gmail.com",
+        "isOwner": false,
+        "createdAt": "2025-03-04",
+        "updatedAt": "2025-03-04"
+      },
+      "type": "HOUSE",
+      "country": "AR",
+      "city": "BA",
+      "address": "Pampa 1340",
+      "services": [
+        "TV",
+        "WIFI",
+        "TV"
+      ],
+      "capacity": 2,
+      "price": 1200,
+      "checkIn": "2019-01-01",
+      "checkOut": "2019-01-02"
+    },
+    {
+      "id": "59a798e4-8ab3-4167-a3fc-d1d55930fdfa",
+      "owner": {
+        "id": "7cf47202-3191-478e-b66b-e862ea374649",
+        "name": "Eduardo",
+        "email": "eduardo@gmail.com",
+        "isOwner": false,
+        "createdAt": "2025-03-04",
+        "updatedAt": "2025-03-04"
+      },
+      "type": "HOUSE",
+      "country": "AR",
+      "city": "BA",
+      "address": "Pampa 1340",
+      "services": [
+        "TV",
+        "WIFI",
+        "TV"
+      ],
+      "capacity": 2,
+      "price": 1200,
+      "checkIn": "2019-01-01",
+      "checkOut": "2019-01-02"
+    }
+  ],
+  "users": [
+    {
+      "id": "7cf47202-3191-478e-b66b-e862ea374649",
+      "name": "Eduardo",
+      "email": "eduardo@gmail.com",
+      "isOwner": false,
+      "createdAt": "2025-03-04",
+      "updatedAt": "2025-03-04"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "f190f186-2c04-4b83-a25d-f191d0d92295",
+      "property": {
+        "id": "4a7440ec-78fc-4461-a3ec-7675cecc6457",
+        "owner": {
+          "id": "7cf47202-3191-478e-b66b-e862ea374649",
+          "name": "Eduardo",
+          "email": "eduardo@gmail.com",
+          "isOwner": false,
+          "createdAt": "2025-03-04",
+          "updatedAt": "2025-03-04"
+        },
+        "type": "HOUSE",
+        "country": "AR",
+        "city": "BA",
+        "address": "Pampa 1340",
+        "services": [
+          "TV",
+          "WIFI",
+          "TV"
+        ],
+        "capacity": 2,
+        "price": 1200,
+        "checkIn": "2019-01-01",
+        "checkOut": "2019-01-02"
+      },
+      "client": {
+        "id": "7cf47202-3191-478e-b66b-e862ea374649",
+        "name": "Eduardo",
+        "email": "eduardo@gmail.com",
+        "isOwner": false,
+        "createdAt": "2025-03-04",
+        "updatedAt": "2025-03-04"
+      },
+      "fromDate": "2026-10-05",
+      "toDate": "2026-10-10",
+      "createdAt": "2025-03-05",
+      "updatedAt": "2025-03-05",
+      "state": "PENDING"
+    },
+    {
+      "id": "44b5aae1-c5a1-4008-bb01-872af077496d",
+      "property": {
+        "id": "4a7440ec-78fc-4461-a3ec-7675cecc6457",
+        "owner": {
+          "id": "7cf47202-3191-478e-b66b-e862ea374649",
+          "name": "Eduardo",
+          "email": "eduardo@gmail.com",
+          "isOwner": false,
+          "createdAt": "2025-03-04",
+          "updatedAt": "2025-03-04"
+        },
+        "type": "HOUSE",
+        "country": "AR",
+        "city": "BA",
+        "address": "Pampa 1340",
+        "services": [
+          "TV",
+          "WIFI",
+          "TV"
+        ],
+        "capacity": 2,
+        "price": 1200,
+        "checkIn": "2019-01-01",
+        "checkOut": "2019-01-02"
+      },
+      "client": {
+        "id": "7cf47202-3191-478e-b66b-e862ea374649",
+        "name": "Eduardo",
+        "email": "eduardo@gmail.com",
+        "isOwner": false,
+        "createdAt": "2025-03-04",
+        "updatedAt": "2025-03-04"
+      },
+      "fromDate": "2026-10-05",
+      "toDate": "2026-10-10",
+      "createdAt": "2025-03-05",
+      "updatedAt": "2025-03-05",
+      "state": "PENDING"
+    }
+  ]
+}

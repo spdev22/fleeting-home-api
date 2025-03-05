@@ -1,18 +1,11 @@
-const { properties } = require('../db/alquileres');
 const usersService = require('./usersService');
-const Property = require('../models/property');
+const { v4: uuid } = require('uuid');
+const PropertyModel = require('../db/PropertyModel');
+const userId = "7cf47202-3191-478e-b66b-e862ea374649"
 
 class PropertiesService {
     async getAllProperties() {
-        /* return new Promise((resolve) => {
-            console.log(`El método comenzó y tardará 30 segundos...`);
-
-            setTimeout(() => {
-                console.log("El método ha terminado.");
-                resolve(Properties); // Resolver la promesa con un valor
-            }, 1 * 1000); */
-
-        return properties
+        return PropertyModel.getAllProperties();
     };
 
     async filterProperties(filters) {
@@ -51,15 +44,27 @@ class PropertiesService {
     }
 
     async getPropertyById(id) {
-        return properties.find(property => property.id === id);
+        return PropertyModel.getPropertyById(id);
     }
 
-    async createProperty(ownerId, anObject) {
+    async createProperty(anObject) {
         var { type, country, city, address, services, capacity, price, checkIn, checkOut } = anObject;
-        var owner = await usersService.getUserById(ownerId);
+        var owner = await usersService.getUserById(userId);
 
-        var property = new Property(owner, type, country, city, address, services, capacity, price, checkIn, checkOut);
-        properties.push(property);
+        var property = {
+            id: uuid(),
+            owner: owner,
+            type: type,
+            country: country,
+            city: city,
+            address: address,
+            services: services,
+            capacity: capacity,
+            price: price,
+            checkIn: checkIn,
+            checkOut: checkOut,
+        };
+        PropertyModel.createProperty(property);
 
         return property;
     }

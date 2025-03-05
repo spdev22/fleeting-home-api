@@ -2,3 +2,13 @@
 
 GET http://localhost:3000/users/0
 
+###
+// crear un usuario
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+    "name": "Eduardo",
+    "email": "eduardo@gmail.com",
+    "password": "123456"
+}
