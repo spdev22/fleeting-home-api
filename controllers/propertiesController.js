@@ -1,35 +1,47 @@
 const PropertyResponse = require('../contracts/property/PropertyResponse');
 const propertiesService = require('../services/propertiesService');
 
+const createProperty = async (req, res) => {
+    var propertyCreated = await propertiesService.createProperty({ ...req.body, ownerId: req.userId });
+    if (!propertyCreated) return res.status(403).json({ status: 403, message: 'No se ha podido crear la propiedad' });
+
+    const response = new PropertyResponse(propertyCreated.id, propertyCreated.owner.id, propertyCreated.type, propertyCreated.country, propertyCreated.city, propertyCreated.address, propertyCreated.services, propertyCreated.capacity, propertyCreated.price, propertyCreated.checkIn, propertyCreated.checkOut);
+
+    return res.status(201).json({ property: response });
+}
+
 const getProperties = async (req, res) => {
     const isSearching = req.query && Object.keys(req.query).length > 0;
-    var result;
-    try {
-        result = isSearching ? await propertiesService.filterProperties(req.query) : await propertiesService.getAllProperties();
-        result = result.map(property => new PropertyResponse(property.id, property.owner.id, property.type, property.country, property.city, property.address, property.services, property.capacity, property.price, property.checkIn, property.checkOut));
-    } catch (err) {
-        return res.status(403).json({ message: err.message });
-    }
-    return res.status(200).json(result);
+    const propertiesFinded = isSearching ? await propertiesService.filterProperties(req.query) : await propertiesService.getAllProperties();
+    if (!propertiesFinded) res.send(401).json({ status: 500, message: 'Something went wrong' });
+
+    // map to property responses
+    const response = propertiesFinded.map(property => new PropertyResponse(property.id, property.owner.id, property.type, property.country, property.city, property.address, property.services, property.capacity, property.price, property.checkIn, property.checkOut));
+
+    return res.status(200).json({ status: 200, properties: response });
 }
 
 const getPropertyById = async (req, res) => {
 
-    var idSearched = req.params.id;
-    var property = await propertiesService.getPropertyById(idSearched);
-    if (!property) { return res.status(404).json({ message: 'No se ha encontrado la propiedad' }); }
-    var result = new PropertyResponse(property.id, property.owner.id, property.type, property.country, property.city, property.address, property.services, property.capacity, property.price, property.checkIn, property.checkOut);
-    return res.status(200).json(result);
+    var propertyId = req.params.id;
+    var propertyFinded = await propertiesService.getPropertyById(propertyId);
+    if (!propertyFinded) { return res.status(404).json({ message: 'No se ha encontrado la propiedad' }); }
+    var response = new PropertyResponse(
+        propertyFinded.id,
+        propertyFinded.owner.id,
+        propertyFinded.type,
+        propertyFinded.country,
+        propertyFinded.city,
+        propertyFinded.address,
+        propertyFinded.services,
+        propertyFinded.capacity,
+        propertyFinded.price,
+        propertyFinded.checkIn,
+        propertyFinded.checkOut);
+    return res.status(200).json({ property: response });
 }
 
-const createProperty = async (req, res) => {
-    var { type, country, city, address, services, capacity, price, checkIn, checkOut } = req.body;
-    var newProperty = await propertiesService.createProperty({ type, country, city, address, services, capacity, price, checkIn, checkOut });
 
-    var response = new PropertyResponse(newProperty.id, newProperty.owner.id, newProperty.type, newProperty.country, newProperty.city, newProperty.address, newProperty.services, newProperty.capacity, newProperty.price, newProperty.checkIn, newProperty.checkOut);
-
-    return res.status(201).json(response);
-}
 
 
 module.exports = {

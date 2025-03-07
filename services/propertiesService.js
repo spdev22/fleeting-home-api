@@ -1,7 +1,8 @@
 const usersService = require('./usersService');
+const reservationService = require('./reservationsService');
 const { v4: uuid } = require('uuid');
+const dayjs = require('dayjs');
 const PropertyModel = require('../db/PropertyModel');
-const userId = "7cf47202-3191-478e-b66b-e862ea374649"
 
 class PropertiesService {
     async getAllProperties() {
@@ -9,15 +10,18 @@ class PropertiesService {
     };
 
     async filterProperties(filters) {
-        if (!filters.city || !filters.checkIn || !filters.checkOut) throw new Error('Las propiedades checkIn, checkOut y city son obligatorias');
+        // filter properties by the filters provided
+        const properties = PropertyModel.getAllProperties()
 
-        var filteredProperties = properties.filter(
+
+        return properties.filter(
             property => {
                 var cityCondition = property.city === filters.city;
-                var checkInCondition = property.checkIn === filters.checkIn;
-                var checkOutCondition = property.checkOut === filters.checkOut;
-                var conditions = [cityCondition, checkInCondition, checkOutCondition];
+                var availableBetweenDates = !reservationService.isPropertyReservedBetween(property, dayjs(filters.fromDate), dayjs(filters.toDate));
+                // mandatory conditions
+                var conditions = [cityCondition, availableBetweenDates];
 
+                // check filters required for the property and add them to the conditions array
                 if (filters.capacity) {
                     filters.capacity = Number(filters.capacity);
                     var capacityCondition = property.capacity === filters.capacity;
@@ -32,15 +36,13 @@ class PropertiesService {
                     var maxPriceCondition = property.price <= filters.priceMax;
                     conditions.push(maxPriceCondition);
                 }
-                console.log(conditions)
+
+                // the conditions are linked by means of a logical conjunction
                 var fulfills = conditions.reduce((chain, condition) => {
                     return chain && condition;
                 }, true)
-                console.log(fulfills)
                 return fulfills;
-            });
-
-        return filteredProperties;
+            });;
     }
 
     async getPropertyById(id) {
@@ -48,8 +50,8 @@ class PropertiesService {
     }
 
     async createProperty(anObject) {
-        var { type, country, city, address, services, capacity, price, checkIn, checkOut } = anObject;
-        var owner = await usersService.getUserById(userId);
+        var { ownerId, type, country, city, address, services, capacity, price, checkIn, checkOut } = anObject;
+        var owner = await usersService.getUserById(ownerId);
 
         var property = {
             id: uuid(),

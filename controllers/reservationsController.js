@@ -5,21 +5,27 @@ const ReservationResponse = require('../contracts/reservation/ReservationRespons
 const getReservations = async (req, res) => {
     try {
         var { future } = req.query;
-        var reservations = await reservationsService.getReservations(future)
+        var reservations = await reservationsService.getReservations(req.userId, future)
     }
     catch (err) {
         return res.status(403).json({ message: err.message });
     }
-    console.log(reservations)
     var result = reservations.map(reservation => new ReservationResponse(reservation.id, reservation.property.id, reservation.client.id, reservation.fromDate, reservation.toDate, reservation.state))
     return res.status(200).json({ message: 'Todas las reservas del usuario', result });
 }
 
+const getReservationsReceived = async (req, res) => {
+
+    const reservationsReceived = await reservationsService.getReservationsReceivedForUser(req.userId);
+    var result = reservationsReceived.map(reservation => new ReservationResponse(reservation.id, reservation.property.id, reservation.client.id, reservation.fromDate, reservation.toDate, reservation.state))
+    return res.status(200).json({ message: 'Todas las reservas recibidas', result });
+}
+
 const createReservation = async (req, res) => {
     var { propertyId, fromDate, toDate } = req.body;
+    const clientId = req.userId
     try {
-        var reservation = await reservationsService.createReservation(propertyId, fromDate, toDate);
-
+        var reservation = await reservationsService.createReservation(clientId, propertyId, fromDate, toDate);
     } catch (err) {
         return res.status(403).json({ message: err.message });
     }
@@ -29,8 +35,9 @@ const createReservation = async (req, res) => {
 const updateReservation = async (req, res) => {
     var { id } = req.params;
     var { action } = req.body;
+
     try {
-        var reservation = await reservationsService.updateReservation(id, action);
+        var reservation = await reservationsService.updateReservation(req.userId, id, action);
     } catch (err) {
         return res.status(403).json({ message: err.message });
     }
@@ -38,4 +45,4 @@ const updateReservation = async (req, res) => {
 }
 
 
-module.exports = { updateReservation, createReservation, getReservations };
+module.exports = { updateReservation, createReservation, getReservations, getReservationsReceived };

@@ -1,10 +1,16 @@
 var router = require('express').Router();
 
-var propertiesController = require('../../controllers/propertiesController');
-var { validateCreateProperty } = require('../../validators/properties');
+var { getProperties, getPropertyById, createProperty } = require('../../controllers/propertiesController');
+const { verifyIsValidToken, verifyUserIsRegistered } = require('../../middlewares/auth/authentication');
 
-router.get('/', propertiesController.getProperties);
-router.get('/:id', propertiesController.getPropertyById);
-router.post('/', validateCreateProperty, propertiesController.createProperty);
+
+// handler for register user
+router.post('/', verifyIsValidToken, verifyUserIsRegistered, createProperty);
+
+// handler for get properties
+router.get('/', getProperties);
+
+// handler for get an property by id
+router.get('/:id', getPropertyById);
 
 module.exports = router;

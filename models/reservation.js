@@ -2,10 +2,9 @@ const dayjs = require('dayjs');
 
 class Reservation {
 
-    static id = 0;
-
-    constructor(client, fromDate, toDate) {
-        this.id = Reservation.id++;
+    constructor(id, property, client, fromDate, toDate) {
+        this.id = id;
+        this.property = property;
         this.state = 'PENDING';
         this.createdAt = dayjs();
         this.updatedAt = null;
@@ -16,12 +15,17 @@ class Reservation {
 
     accept() {
         this.state = 'ACCEPTED';
-        this.updatedAt = new Date()
+        this.updatedAt = dayjs();
     }
 
     reject() {
         this.state = 'REJECTED';
-        this.updatedAt = new Date()
+        this.updatedAt = dayjs()
+    }
+
+    cancel() {
+        this.state = 'CANCELLED';
+        this.updatedAt = dayjs();
     }
 }
 

@@ -1,8 +1,13 @@
-// Publicate a property
+// feature: publish a property
+@token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIyNzQ3ZGEzLWRmNGUtNDI5ZC04NmM2LTg4MjZjNzNjM2QwMiIsImlhdCI6MTc0MTI3Mjc4MywiZXhwIjoxNzQxMzU5MTgzfQ.Gy3cYQmGpAzxewKqmePMRWmiFySC493mWvguh8QYygE
+
+// preconditions:
+//              - user is registered in the system
 POST http://localhost:3000/properties
 Content-Type: application/json
+Authorization:{{token}}
 
-{
+{   
     "type": "HOUSE",
     "country": "AR",
     "city": "BA",
@@ -14,17 +19,18 @@ Content-Type: application/json
     "checkOut": "2019-01-02"
 }
 ##############################################################
-
-// Get all properties
+// feature: get properties published
 GET http://localhost:3000/properties
-
 ###################################################################
 
-// Get a property by id
-@id = 4a7440ec-78fc-4461-a3ec-7675cecc6457
-GET http://localhost:3000/properties/{{id}}
+// feature: get a property by id
+@id=ef190b8a-f672-451c-86b6-7ddf2fba6f98
+GET http://localhost:3000/properties/ef190b8a-f672-451c-86b6-7ddf2fba6f98
 
 ###
 
-// Search properties with filters
-GET http://localhost:3000/properties?city=BAcapacity=2&priceMin=1000
+// feature: get properties with filters\
+
+// preconditions:
+//  - city, entry date, out date are mandatory
+GET http://localhost:3000/properties?city=BA&capacity=2&fromDate=2025-03-06&toDate=2025-03-07

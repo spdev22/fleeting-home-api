@@ -1,14 +1,15 @@
+const dayjs = require("dayjs");
 
 class User {
 
-    static id = 0;
-
-    constructor(name, email, phoneNumber, isOwner = false) {
-        this.id = User.id++;
+    constructor(id, name, email, password, phoneNumber) {
+        this.id = id;
         this.name = name;
         this.email = email;
+        this.password = password;
         this.phoneNumber = phoneNumber;
-        this.isOwner = isOwner;
+        this.createdAt = dayjs().format('YYYY-MM-DD');
+        this.updatedAt = dayjs().format('YYYY-MM-DD');
     }
 }
 

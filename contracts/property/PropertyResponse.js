@@ -1,6 +1,6 @@
 class PropertyResponse {
     constructor(propertyId, ownerId, type, country, city, address, services, capacity, price, checkIn, checkOut) {
-        this.propertyId = propertyId;
+        this.id = propertyId;
         this.ownerId = ownerId;
         this.type = type;
         this.country = country;

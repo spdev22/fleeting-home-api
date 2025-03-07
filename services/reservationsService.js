@@ -3,13 +3,13 @@ const { v4: uuid } = require('uuid');
 const UserModel = require('../db/UserModel');
 const PropertyModel = require('../db/PropertyModel');
 const ReservationModel = require('../db/ReservationModel');
-const userId = "7cf47202-3191-478e-b66b-e862ea374649"
+const Reservation = require('../models/Reservation');
 
-const getReservations = (future) => {
+
+
+const getReservations = (userId, future) => {
     var result;
     if (future !== undefined) {
-        ReservationModel.getAllReservations()
-        //todo: debo implementar el jwt
         result = ReservationModel.getReservationsForUserId(userId).filter(reservations => reservations.fromDate > dayjs() && reservations.state === 'ACCEPTED');
     }
     else {
@@ -18,51 +18,46 @@ const getReservations = (future) => {
     return result;
 }
 
-const createReservation = (propertyId, fromDate, toDate) => {
+const getReservationsReceivedForUser = userId => {
+    return ReservationModel.getReservationsReceivedForUser(userId);
+}
+
+const createReservation = (clientId, propertyId, fromDate, toDate) => {
 
     const propertyToReserve = PropertyModel.getPropertyById(propertyId);
     if (!propertyToReserve) throw new Error('La propiedad no existe');
 
     if (isPropertyReservedBetween(propertyToReserve, dayjs(fromDate), dayjs(toDate))) throw new Error('La propiedad ya está reservada entre esas fechas');
 
-    // todo: implementar el jwt
-    const user = UserModel.getUserById(userId);
+    const user = UserModel.getUserById(clientId);
 
     if (!user) throw new Error('El usuario no existe');
-    const reservation = {
-        id: uuid(),
-        property: propertyToReserve,
-        client: user,
-        fromDate: dayjs(fromDate).format('YYYY-MM-DD'),
-        toDate: dayjs(toDate).format('YYYY-MM-DD'),
-        createdAt: dayjs().format('YYYY-MM-DD'),
-        updatedAt: dayjs().format('YYYY-MM-DD'),
-        state: 'PENDING'
-    };
+
+    const reservation = new Reservation(uuid(), propertyToReserve, user, dayjs(fromDate), dayjs(toDate));
+
     ReservationModel.createReservation(reservation);
     return reservation;
 }
 
 const isPropertyReservedBetween = (property, fromDate, toDate) => {
-    console.log(property)
     return ReservationModel.getReservationsForPropertyId(property.id).some(reservation => fromDate < reservation.toDate && toDate > reservation.fromDate);
 }
 
-const updateReservation = (reservationId, actionType) => {
+const isOwner = (reservation, userId) => reservation.property.owner.id === userId;
+const isClient = (reservation, userId) => reservation.client.id === userId;
 
-    var reservationToUpdate = ReservationModel.getReservationForId(reservationId);
 
-    if (!reservationToUpdate) throw new Error('La reserva no existe');
-    console.log(reservationToUpdate)
-    if (actionType === 'ACCEPT') {
-        reservationToUpdate.accept();
-    } else if (actionType === 'REJECT') {
-        reservationToUpdate.reject();
-    } else {
-        throw new Error('Accion invalida');
-    }
-    ReservationModel.updateReservation(reservationToUpdate);
-    return reservationToUpdate;
+const updateReservation = (userId, reservationId, actionType) => {
+    const reservation = ReservationModel.getReservationForId(reservationId);
+
+    if (!reservation) throw new Error('La reserva no existe');
+    console.log(reservation)
+    if (actionType === 'REJECT' && (isClient(reservation, userId) || isOwner(reservation, userId))) reservation.reject();
+    if (actionType === 'ACCEPT' && isOwner(reservation, userId)) reservation.accept();
+    if (actionType === 'CANCEL' && isClient(reservation, userId)) reservation.cancel();
+
+    ReservationModel.updateReservation(reservation);
+    return reservation;
 }
 
-module.exports = { getReservations, createReservation, updateReservation };
+module.exports = { getReservations, createReservation, updateReservation, isPropertyReservedBetween, getReservationsReceivedForUser };
