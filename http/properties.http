@@ -1,5 +1,5 @@
 // feature: publish a property
-@token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIyNzQ3ZGEzLWRmNGUtNDI5ZC04NmM2LTg4MjZjNzNjM2QwMiIsImlhdCI6MTc0MTI3Mjc4MywiZXhwIjoxNzQxMzU5MTgzfQ.Gy3cYQmGpAzxewKqmePMRWmiFySC493mWvguh8QYygE
+@token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE5NTY4Y2JiLTNlMjctNDg2MC04NDY3LTFlNzMyOGZhYjhiZiIsImlhdCI6MTc0MzQyMTkwNywiZXhwIjoxNzQzNTA4MzA3fQ.HwB8EMCD_5ZyROdnj6Fo59vG73YiH20Ra355lOMMZlQ
 
 // preconditions:
 //              - user is registered in the system
@@ -24,9 +24,8 @@ GET http://localhost:3000/properties
 ###################################################################
 
 // feature: get a property by id
-@id=ef190b8a-f672-451c-86b6-7ddf2fba6f98
-GET http://localhost:3000/properties/ef190b8a-f672-451c-86b6-7ddf2fba6f98
-
+@id=176581cd-0811-44a5-b101-39677c3c27e2
+GET http://localhost:3000/properties/{{id}}
 ###
 
 // feature: get properties with filters\

@@ -5,7 +5,9 @@ const PropertyModel = require('../db/PropertyModel');
 const ReservationModel = require('../db/ReservationModel');
 const Reservation = require('../models/Reservation');
 
-
+const getReservation = reservationId => {
+    return ReservationModel.getReservationForId(reservationId);
+}
 
 const getReservations = (userId, future) => {
     var result;
@@ -60,4 +62,4 @@ const updateReservation = (userId, reservationId, actionType) => {
     return reservation;
 }
 
-module.exports = { getReservations, createReservation, updateReservation, isPropertyReservedBetween, getReservationsReceivedForUser };
+module.exports = { getReservations, getReservation, createReservation, updateReservation, isPropertyReservedBetween, getReservationsReceivedForUser };

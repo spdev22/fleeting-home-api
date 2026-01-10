@@ -1,551 +1,74 @@
 {
-  "properties": [
-    {
-      "id": "ef190b8a-f672-451c-86b6-7ddf2fba6f98",
-      "owner": {
-        "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-        "name": "Jose",
-        "email": "jose@gmail.com",
-        "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-        "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      },
-      "type": "HOUSE",
-      "country": "AR",
-      "city": "BA",
-      "address": "Pampa 1340",
-      "services": [
-        "TV",
-        "WIFI",
-        "TV"
-      ],
-      "capacity": 2,
-      "price": 1200,
-      "checkIn": "2019-01-01",
-      "checkOut": "2019-01-02"
-    },
-    {
-      "id": "f6d7db6e-0cc4-4ff2-a2e9-f4d2c59b0e37",
-      "owner": {
-        "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-        "name": "Jose",
-        "email": "jose@gmail.com",
-        "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-        "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      },
-      "type": "HOUSE",
-      "country": "AR",
-      "city": "BA",
-      "address": "Pampa 1340",
-      "services": [
-        "TV",
-        "WIFI",
-        "TV"
-      ],
-      "capacity": 2,
-      "price": 1200,
-      "checkIn": "2019-01-01",
-      "checkOut": "2019-01-02"
-    },
-    {
-      "id": "e3c12aaa-c959-4783-af6e-bad2451afb2e",
-      "owner": {
-        "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-        "name": "Jose",
-        "email": "jose@gmail.com",
-        "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-        "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      },
-      "type": "HOUSE",
-      "country": "AR",
-      "city": "BA",
-      "address": "Pampa 1340",
-      "services": [
-        "TV",
-        "WIFI",
-        "TV"
-      ],
-      "capacity": 2,
-      "price": 1200,
-      "checkIn": "2019-01-01",
-      "checkOut": "2019-01-02"
-    },
-    {
-      "id": "8b296d3c-6ae9-4c65-bf4a-82ad8dceee8e",
-      "owner": {
-        "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-        "name": "Jose",
-        "email": "jose@gmail.com",
-        "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-        "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      },
-      "type": "HOUSE",
-      "country": "AR",
-      "city": "BA",
-      "address": "Pampa 1340",
-      "services": [
-        "TV",
-        "WIFI",
-        "TV"
-      ],
-      "capacity": 2,
-      "price": 1200,
-      "checkIn": "2019-01-01",
-      "checkOut": "2019-01-02"
-    },
-    {
-      "id": "84b797bb-a51f-472c-b028-128d0b7b59b4",
-      "owner": {
-        "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-        "name": "Jose",
-        "email": "jose@gmail.com",
-        "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-        "phoneNumber": "123456789",
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      },
-      "type": "HOUSE",
-      "country": "AR",
-      "city": "BA",
-      "address": "Pampa 1340",
-      "services": [
-        "TV",
-        "WIFI",
-        "TV"
-      ],
-      "capacity": 2,
-      "price": 1200,
-      "checkIn": "2019-01-01",
-      "checkOut": "2019-01-02"
-    },
-    {
-      "id": "372cc2f4-8919-4e12-b973-c5bff1f6dc0b",
-      "owner": {
-        "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-        "name": "Jose",
-        "email": "jose@gmail.com",
-        "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-        "phoneNumber": "123456789",
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      },
-      "type": "HOUSE",
-      "country": "AR",
-      "city": "BA",
-      "address": "Pampa 1340",
-      "services": [
-        "TV",
-        "WIFI",
-        "TV"
-      ],
-      "capacity": 2,
-      "price": 1200,
-      "checkIn": "2019-01-01",
-      "checkOut": "2019-01-02"
-    }
-  ],
   "users": [
     {
-      "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-      "name": "Jose",
-      "email": "jose@gmail.com",
-      "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
+      "id": "3385a655-53d1-4273-95e2-914f198a20bc",
+      "name": "yamila",
+      "email": "yamila@gmail.com",
+      "password": "$2b$08$BKiEaMkPfFARjK4SInPDwuXht0TN828NHJkbvEmxKREVX2VAXRzbO",
       "phoneNumber": "123456789",
-      "isOwner": false,
-      "createdAt": "2025-03-06",
-      "updatedAt": "2025-03-06"
+      "createdAt": "2025-03-31",
+      "updatedAt": "2025-03-31"
     },
     {
-      "id": "cf99225c-f499-4757-b90c-10cd7c88fb20",
+      "id": "19568cbb-3e27-4860-8467-1e7328fab8bf",
       "name": "Eduardo",
       "email": "ed@gmail.com",
-      "password": "$2b$08$9uXSzq8jRETrmKk5fNTyo.uclirGq4sw7hJPfA3CGTmCTk9M3Lu5q",
+      "password": "$2b$08$nCkuTxi2ryh.AzUvgU0wWOivLYyh3vs1aBKMqKQ2BM57RVVDyDkj2",
       "phoneNumber": "123456789",
-      "isOwner": false,
-      "createdAt": "2025-03-06",
-      "updatedAt": "2025-03-06"
-    },
-    {
-      "id": "1c33623d-36aa-422f-9b93-cca59a3a7c4c",
-      "name": "Pepe",
-      "email": "Pepe@gmail.com",
-      "password": "$2b$08$bS5gk/va1d6D9coc0aMSKudeFAB1VyBmZymYhX3BJypFlnt1EYIgG",
-      "phoneNumber": "123456789",
-      "createdAt": "2025-03-06",
-      "updatedAt": "2025-03-06"
-    },
-    {
-      "id": "9fc01cac-2339-4a82-9585-611533c7c394",
-      "name": "Yamila",
-      "email": "Yamila@gmail.com",
-      "password": "$2b$08$SH1aUAUQHGuuCpv3ZY3i4eUzHKjP5Q1mGMOJ40P/AXEntsWDAWX1m",
-      "phoneNumber": "123456789",
-      "createdAt": "2025-03-06",
-      "updatedAt": "2025-03-06"
+      "createdAt": "2025-03-31",
+      "updatedAt": "2025-03-31"
     }
   ],
-  "reservations": [
+  "properties": [
     {
-      "id": "1d2318c0-5571-41ad-a6ee-2273012f1c1a",
-      "property": {
-        "id": "ef190b8a-f672-451c-86b6-7ddf2fba6f98",
-        "owner": {
-          "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-          "name": "Jose",
-          "email": "jose@gmail.com",
-          "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-          "phoneNumber": "123456789",
-          "isOwner": false,
-          "createdAt": "2025-03-06",
-          "updatedAt": "2025-03-06"
-        },
-        "type": "HOUSE",
-        "country": "AR",
-        "city": "BA",
-        "address": "Pampa 1340",
-        "services": [
-          "TV",
-          "WIFI",
-          "TV"
-        ],
-        "capacity": 2,
-        "price": 1200,
-        "checkIn": "2019-01-01",
-        "checkOut": "2019-01-02"
-      },
-      "state": "PENDING",
-      "createdAt": "2025-03-06T17:57:51.929Z",
-      "updatedAt": null,
-      "fromDate": "2026-10-05T03:00:00.000Z",
-      "toDate": "2026-10-10T03:00:00.000Z",
-      "client": {
-        "id": "cf99225c-f499-4757-b90c-10cd7c88fb20",
+      "id": "176581cd-0811-44a5-b101-39677c3c27e2",
+      "owner": {
+        "id": "19568cbb-3e27-4860-8467-1e7328fab8bf",
         "name": "Eduardo",
         "email": "ed@gmail.com",
-        "password": "$2b$08$9uXSzq8jRETrmKk5fNTyo.uclirGq4sw7hJPfA3CGTmCTk9M3Lu5q",
+        "password": "$2b$08$nCkuTxi2ryh.AzUvgU0wWOivLYyh3vs1aBKMqKQ2BM57RVVDyDkj2",
         "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      }
+        "createdAt": "2025-03-31",
+        "updatedAt": "2025-03-31"
+      },
+      "type": "HOUSE",
+      "country": "AR",
+      "city": "BA",
+      "address": "Pampa 1340",
+      "services": [
+        "TV",
+        "WIFI",
+        "TV"
+      ],
+      "capacity": 2,
+      "price": 1200,
+      "checkIn": "2019-01-01",
+      "checkOut": "2019-01-02"
     },
     {
-      "id": "2d7c8a73-05ba-4371-8030-030f6f2f8778",
-      "property": {
-        "id": "ef190b8a-f672-451c-86b6-7ddf2fba6f98",
-        "owner": {
-          "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-          "name": "Jose",
-          "email": "jose@gmail.com",
-          "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-          "phoneNumber": "123456789",
-          "isOwner": false,
-          "createdAt": "2025-03-06",
-          "updatedAt": "2025-03-06"
-        },
-        "type": "HOUSE",
-        "country": "AR",
-        "city": "BA",
-        "address": "Pampa 1340",
-        "services": [
-          "TV",
-          "WIFI",
-          "TV"
-        ],
-        "capacity": 2,
-        "price": 1200,
-        "checkIn": "2019-01-01",
-        "checkOut": "2019-01-02"
-      },
-      "state": "PENDING",
-      "createdAt": "2025-03-06T18:00:54.264Z",
-      "updatedAt": null,
-      "fromDate": "2026-10-05T03:00:00.000Z",
-      "toDate": "2026-10-10T03:00:00.000Z",
-      "client": {
-        "id": "cf99225c-f499-4757-b90c-10cd7c88fb20",
+      "id": "f3803a76-16ed-4fc9-bf0f-b479c694ccb1",
+      "owner": {
+        "id": "19568cbb-3e27-4860-8467-1e7328fab8bf",
         "name": "Eduardo",
         "email": "ed@gmail.com",
-        "password": "$2b$08$9uXSzq8jRETrmKk5fNTyo.uclirGq4sw7hJPfA3CGTmCTk9M3Lu5q",
+        "password": "$2b$08$nCkuTxi2ryh.AzUvgU0wWOivLYyh3vs1aBKMqKQ2BM57RVVDyDkj2",
         "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      }
-    },
-    {
-      "id": "4cb8af7c-32ff-4db8-8610-82d24df83928",
-      "property": {
-        "id": "ef190b8a-f672-451c-86b6-7ddf2fba6f98",
-        "owner": {
-          "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-          "name": "Jose",
-          "email": "jose@gmail.com",
-          "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-          "phoneNumber": "123456789",
-          "isOwner": false,
-          "createdAt": "2025-03-06",
-          "updatedAt": "2025-03-06"
-        },
-        "type": "HOUSE",
-        "country": "AR",
-        "city": "BA",
-        "address": "Pampa 1340",
-        "services": [
-          "TV",
-          "WIFI",
-          "TV"
-        ],
-        "capacity": 2,
-        "price": 1200,
-        "checkIn": "2019-01-01",
-        "checkOut": "2019-01-02"
+        "createdAt": "2025-03-31",
+        "updatedAt": "2025-03-31"
       },
-      "state": "PENDING",
-      "createdAt": "2025-03-06T18:01:11.315Z",
-      "updatedAt": null,
-      "fromDate": "2026-10-05T03:00:00.000Z",
-      "toDate": "2026-10-10T03:00:00.000Z",
-      "client": {
-        "id": "cf99225c-f499-4757-b90c-10cd7c88fb20",
-        "name": "Eduardo",
-        "email": "ed@gmail.com",
-        "password": "$2b$08$9uXSzq8jRETrmKk5fNTyo.uclirGq4sw7hJPfA3CGTmCTk9M3Lu5q",
-        "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      }
-    },
-    {
-      "id": "3a7d8cf6-bd45-4c0d-9026-8310cc1b8af8",
-      "property": {
-        "id": "ef190b8a-f672-451c-86b6-7ddf2fba6f98",
-        "owner": {
-          "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-          "name": "Jose",
-          "email": "jose@gmail.com",
-          "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-          "phoneNumber": "123456789",
-          "isOwner": false,
-          "createdAt": "2025-03-06",
-          "updatedAt": "2025-03-06"
-        },
-        "type": "HOUSE",
-        "country": "AR",
-        "city": "BA",
-        "address": "Pampa 1340",
-        "services": [
-          "TV",
-          "WIFI",
-          "TV"
-        ],
-        "capacity": 2,
-        "price": 1200,
-        "checkIn": "2019-01-01",
-        "checkOut": "2019-01-02"
-      },
-      "state": "PENDING",
-      "createdAt": "2025-03-06T18:01:17.546Z",
-      "updatedAt": null,
-      "fromDate": "2026-10-05T03:00:00.000Z",
-      "toDate": "2026-10-10T03:00:00.000Z",
-      "client": {
-        "id": "cf99225c-f499-4757-b90c-10cd7c88fb20",
-        "name": "Eduardo",
-        "email": "ed@gmail.com",
-        "password": "$2b$08$9uXSzq8jRETrmKk5fNTyo.uclirGq4sw7hJPfA3CGTmCTk9M3Lu5q",
-        "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      }
-    },
-    {
-      "id": "655fb360-a846-420e-bebc-8e29bb9d5fd9",
-      "property": {
-        "id": "ef190b8a-f672-451c-86b6-7ddf2fba6f98",
-        "owner": {
-          "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-          "name": "Jose",
-          "email": "jose@gmail.com",
-          "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-          "phoneNumber": "123456789",
-          "isOwner": false,
-          "createdAt": "2025-03-06",
-          "updatedAt": "2025-03-06"
-        },
-        "type": "HOUSE",
-        "country": "AR",
-        "city": "BA",
-        "address": "Pampa 1340",
-        "services": [
-          "TV",
-          "WIFI",
-          "TV"
-        ],
-        "capacity": 2,
-        "price": 1200,
-        "checkIn": "2019-01-01",
-        "checkOut": "2019-01-02"
-      },
-      "state": "PENDING",
-      "createdAt": "2025-03-06T18:01:48.015Z",
-      "updatedAt": null,
-      "fromDate": "2026-10-05T03:00:00.000Z",
-      "toDate": "2026-10-10T03:00:00.000Z",
-      "client": {
-        "id": "cf99225c-f499-4757-b90c-10cd7c88fb20",
-        "name": "Eduardo",
-        "email": "ed@gmail.com",
-        "password": "$2b$08$9uXSzq8jRETrmKk5fNTyo.uclirGq4sw7hJPfA3CGTmCTk9M3Lu5q",
-        "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      }
-    },
-    {
-      "id": "361137bb-416c-49b2-9aa2-66e41d857ea7",
-      "property": {
-        "id": "ef190b8a-f672-451c-86b6-7ddf2fba6f98",
-        "owner": {
-          "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-          "name": "Jose",
-          "email": "jose@gmail.com",
-          "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-          "phoneNumber": "123456789",
-          "isOwner": false,
-          "createdAt": "2025-03-06",
-          "updatedAt": "2025-03-06"
-        },
-        "type": "HOUSE",
-        "country": "AR",
-        "city": "BA",
-        "address": "Pampa 1340",
-        "services": [
-          "TV",
-          "WIFI",
-          "TV"
-        ],
-        "capacity": 2,
-        "price": 1200,
-        "checkIn": "2019-01-01",
-        "checkOut": "2019-01-02"
-      },
-      "state": "PENDING",
-      "createdAt": "2025-03-06T18:02:32.461Z",
-      "updatedAt": null,
-      "fromDate": "2026-10-05T03:00:00.000Z",
-      "toDate": "2026-10-10T03:00:00.000Z",
-      "client": {
-        "id": "cf99225c-f499-4757-b90c-10cd7c88fb20",
-        "name": "Eduardo",
-        "email": "ed@gmail.com",
-        "password": "$2b$08$9uXSzq8jRETrmKk5fNTyo.uclirGq4sw7hJPfA3CGTmCTk9M3Lu5q",
-        "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      }
-    },
-    {
-      "id": "2bc4c225-f422-4b91-90bb-9f9bfec18bd9",
-      "property": {
-        "id": "ef190b8a-f672-451c-86b6-7ddf2fba6f98",
-        "owner": {
-          "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-          "name": "Jose",
-          "email": "jose@gmail.com",
-          "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-          "phoneNumber": "123456789",
-          "isOwner": false,
-          "createdAt": "2025-03-06",
-          "updatedAt": "2025-03-06"
-        },
-        "type": "HOUSE",
-        "country": "AR",
-        "city": "BA",
-        "address": "Pampa 1340",
-        "services": [
-          "TV",
-          "WIFI",
-          "TV"
-        ],
-        "capacity": 2,
-        "price": 1200,
-        "checkIn": "2019-01-01",
-        "checkOut": "2019-01-02"
-      },
-      "state": "ACCEPTED",
-      "createdAt": "2025-03-06T18:12:44.331Z",
-      "updatedAt": "2025-03-06T18:12:44.331Z",
-      "fromDate": "2026-10-05T03:00:00.000Z",
-      "toDate": "2026-10-10T03:00:00.000Z",
-      "client": {
-        "id": "cf99225c-f499-4757-b90c-10cd7c88fb20",
-        "name": "Eduardo",
-        "email": "ed@gmail.com",
-        "password": "$2b$08$9uXSzq8jRETrmKk5fNTyo.uclirGq4sw7hJPfA3CGTmCTk9M3Lu5q",
-        "phoneNumber": "123456789",
-        "isOwner": false,
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      }
-    },
-    {
-      "id": "397fd519-1593-4662-a3f4-1fe1296efb34",
-      "property": {
-        "id": "ef190b8a-f672-451c-86b6-7ddf2fba6f98",
-        "owner": {
-          "id": "b2747da3-df4e-429d-86c6-8826c73c3d02",
-          "name": "Jose",
-          "email": "jose@gmail.com",
-          "password": "$2b$08$CHzVjPfECl3cdVv7QI31IO/iB8vf2Fhg000BC1IUUYKJxFqbu/oUm",
-          "phoneNumber": "123456789",
-          "isOwner": false,
-          "createdAt": "2025-03-06",
-          "updatedAt": "2025-03-06"
-        },
-        "type": "HOUSE",
-        "country": "AR",
-        "city": "BA",
-        "address": "Pampa 1340",
-        "services": [
-          "TV",
-          "WIFI",
-          "TV"
-        ],
-        "capacity": 2,
-        "price": 1200,
-        "checkIn": "2019-01-01",
-        "checkOut": "2019-01-02"
-      },
-      "state": "CANCELLED",
-      "createdAt": "2025-03-06T19:37:27.579Z",
-      "updatedAt": "2025-03-06T19:37:27.581Z",
-      "fromDate": "2026-10-05T03:00:00.000Z",
-      "toDate": "2026-10-10T03:00:00.000Z",
-      "client": {
-        "id": "cf99225c-f499-4757-b90c-10cd7c88fb20",
-        "name": "Eduardo",
-        "email": "ed@gmail.com",
-        "password": "$2b$08$9uXSzq8jRETrmKk5fNTyo.uclirGq4sw7hJPfA3CGTmCTk9M3Lu5q",
-        "phoneNumber": "123456789",
-        "createdAt": "2025-03-06",
-        "updatedAt": "2025-03-06"
-      }
+      "type": "HOUSE",
+      "country": "AR",
+      "city": "BA",
+      "address": "Pampa 1340",
+      "services": [
+        "TV",
+        "WIFI",
+        "TV"
+      ],
+      "capacity": 2,
+      "price": 1200,
+      "checkIn": "2019-01-01",
+      "checkOut": "2019-01-02"
     }
   ]
 }

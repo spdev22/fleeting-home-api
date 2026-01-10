@@ -1,6 +1,5 @@
-class PropertyResponse {
-    constructor(propertyId, ownerId, type, country, city, address, services, capacity, price, checkIn, checkOut) {
-        this.id = propertyId;
+class CreatePropertyRequest {
+    constructor(ownerId, type, country, city, address, services, capacity, price, checkIn, checkOut) {
         this.ownerId = ownerId;
         this.type = type;
         this.country = country;
@@ -14,4 +13,4 @@ class PropertyResponse {
     }
 }
 
-module.exports = PropertyResponse;
+module.exports = CreatePropertyRequest;

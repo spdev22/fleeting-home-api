@@ -2,10 +2,10 @@ const dayjs = require('dayjs');
 
 class Reservation {
 
-    constructor(id, property, client, fromDate, toDate) {
+    constructor(id, property, client, fromDate, toDate, state) {
         this.id = id;
         this.property = property;
-        this.state = 'PENDING';
+        this.state = state || 'PENDING';
         this.createdAt = dayjs();
         this.updatedAt = null;
         this.fromDate = fromDate;

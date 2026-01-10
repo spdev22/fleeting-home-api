@@ -1,0 +1,17 @@
+POST http://localhost:3000/reviews?target=tenant
+Content-Type: application/json
+
+{
+    "reservationId": "bce77aee-71a9-4b81-926e-65dea6090170",
+    "type": "TENANT",
+    "ranks": [
+        {
+            "categoryId": 3,
+            "score": 5
+        },
+        {
+            "categoryId": 5,
+            "score": 4
+        }
+    ]
+}

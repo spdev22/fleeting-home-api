@@ -1,12 +1,12 @@
-const propertyTypes = require('./PropertyTypes');
+const { HOUSE } = require('../models/PropertyTypes');
 
 class Property {
-    static id = 0;
 
-    constructor(owner, type = propertyTypes.HOUSE, country, city, address, services, capacity, price, checkIn, checkOut) {
+
+    constructor(id, owner, type = HOUSE, country, city, address, services, capacity, price, checkIn, checkOut) {
+        this.id = id;
         this.owner = owner;
         this.type = type;
-        this.id = Property.id++;
         this.country = country;
         this.city = city;
         this.address = address;

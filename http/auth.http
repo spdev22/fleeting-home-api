@@ -1,16 +1,16 @@
-// register a user : jose
+// register a user
 POST http://localhost:3000/auth/register
 Content-Type: application/json
 
 {
-    "name": "Yamila",
-    "email": "Yamila@gmail.com",
+    "name": "yamila",
+    "email": "yamila@gmail.com",
     "password": "123456",
     "phoneNumber": "123456789"
 }
 
 #####
-// register a user : ed
+// register another user : ed
 POST http://localhost:3000/auth/register
 Content-Type: application/json
 
@@ -20,23 +20,21 @@ Content-Type: application/json
     "password": "123456",
     "phoneNumber": "123456789"
 }
-
 #############################################################################
-// login a user
-POST http://localhost:3000/auth/login
-Content-Type: application/json
-
-{
-    "email": "jose@gmail.com",
-    "password": "123456"
-}
-
-#############################################################################
-// login a user
+// login an user
 POST http://localhost:3000/auth/login
 Content-Type: application/json
 
 {
     "email": "ed@gmail.com",
     "password": "123456"
+}
+#############################################################################
+// login an user with invalid credentials
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "email": "yamila@gmail.com",
+    "password": "123f456"
 }

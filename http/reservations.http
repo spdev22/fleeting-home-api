@@ -1,10 +1,10 @@
-@token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOTkyMjVjLWY0OTktNDc1Ny1iOTBjLTEwY2Q3Yzg4ZmIyMCIsImlhdCI6MTc0MTM0OTAwMCwiZXhwIjoxNzQxNDM1NDAwfQ.3IuEKv1mt4F3Aq6FnMOPNFTWSWepey1XJiiKIV_jrjU
-@tokenOwner=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIyNzQ3ZGEzLWRmNGUtNDI5ZC04NmM2LTg4MjZjNzNjM2QwMiIsImlhdCI6MTc0MTM0ODg4MCwiZXhwIjoxNzQxNDM1MjgwfQ.vKQMRfHwjXQPjY7shjDU24BoFBfLUHa0mb18WKrg42k
+@tokenOwner=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQyODhkM2NkLTFiMmItNDgxNS1hMjBjLTEzYTA3OTA1YTU4NSIsImlhdCI6MTc0MjQwMTU3MiwiZXhwIjoxNzQyNDg3OTcyfQ.oe3hWWYDcqW_CkV5s3pysjGZxo7WXHgJ4uvksAIj9bw
+@token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImM2ZGZmMDU5LTRkNjYtNGM1ZS1hNGQzLWYwYTkyYTFmYjZkMSIsImlhdCI6MTc0MjQwMTY2NiwiZXhwIjoxNzQyNDg4MDY2fQ.kmaN2MO9EKZRabuk7M5ROHXUvtfV3YXup9xUWur8kD8
 ####
 
 // Try to get all reservations received by a user
 GET http://localhost:3000/reservations/received
-Authorization:{{token}}
+Authorization:{{tokenOwner}}
 
 
 ### ##########################################################
@@ -31,7 +31,7 @@ Content-Type: application/json
 Authorization:{{token}}
 
 {
-    "propertyId":"ef190b8a-f672-451c-86b6-7ddf2fba6f98",
+    "propertyId":"bb97995a-6c8c-4317-8982-2f3caebd63c5",
     "fromDate": "2026-10-05",
     "toDate": "2026-10-10"
 }
@@ -43,7 +43,7 @@ Authorization:{{token}}
 //    - user is registred
 //    - user is owner of property
 
-PUT http://localhost:3000/reservations/397fd519-1593-4662-a3f4-1fe1296efb34
+PUT http://localhost:3000/reservations/bce77aee-71a9-4b81-926e-65dea6090170
 Content-Type: application/json
 Authorization: {{tokenOwner}}
 
@@ -59,7 +59,8 @@ Authorization: {{tokenOwner}}
 //    - user is registred
 //    - user is owner of property
 
-PUT http://localhost:3000/reservations/397fd519-1593-4662-a3f4-1fe1296efb34
+PUT http://localhost:3000/reservations/d626d94e-58c8-
+4878-835d-ea709a7645ca
 Content-Type: application/json
 Authorization: {{token}}
 

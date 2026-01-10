@@ -1,23 +1,25 @@
 const usersService = require('../services/usersService');
+const AuthDTO = require('../contracts/authentication/AuthDTO');
+const { isError } = require('../models/Errors/Errors.User');
+const { ErrorResponse, Ok } = require('./utils');
 
 const register = async (req, res) => {
-    var { name, email, password, phoneNumber } = req.body;
-    try {
-        const { token } = await usersService.register(name, email, password, phoneNumber);
-        return res.status(201).json({ status: 201, message: 'Usuario creado', token });
-    } catch (err) {
-        return res.status(403).json({ message: err.message });
-    }
-}
+    const { name, email, password, phoneNumber } = req.body;
+    const result = await usersService.register(name, email, password, phoneNumber);
+
+    if (isError(result)) return ErrorResponse(res, result);
+
+    return Ok(res, new AuthDTO(result.user.email, result.user.phoneNumber, result.token));
+};
 
 const login = async (req, res) => {
+
     var { email, password } = req.body;
-    try {
-        const { token } = await usersService.login(email, password);
-        return res.status(200).json({ message: 'Usuario autenticado', token });
-    } catch (err) {
-        return res.status(403).json({ message: err.message });
-    }
+    const result = await usersService.login(email, password);
+
+    if (isError(result)) return ErrorResponse(res, result);
+
+    return Ok(res, new AuthDTO(result.user.email, result.user.phoneNumber, result.token));
 }
 
 module.exports = { register, login };

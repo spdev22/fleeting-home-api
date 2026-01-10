@@ -1,8 +1,11 @@
-const PropertyTypes = {
+const propertyTypes = Object.freeze({
     HOUSE: 'HOUSE',
-    DEPARTMENT: 'DEPARTMENT',
-    ROOM: 'ROOM',
-    BARBECUE: 'BARBECUE',
-}
+    FLAT: 'FLAT',
+    APARTMENT: 'APARTMENT',
+    HOTEL: 'HOTEL',
+    CABIN: 'CABIN',
+    MOBILE_HOME: 'MOBILE_HOME',
+    OTHER: 'OTHER'
+});
 
-module.exports = PropertyTypes;
+module.exports = propertyTypes;

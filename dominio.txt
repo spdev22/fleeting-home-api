@@ -66,14 +66,19 @@ administracion del sitio:
   
 EN RESUMEN LAS FUNCIONALIDADES REQUERIDAS SON:
 
+
+    terminados:
+
+        + poder registrarse en la plataforma para publicar y reservar
+
+
     + poder publicar una propiedad POST /publications
     + poder buscar una propiedad GET  
     /properties?city=madrid&checkIn=2019-01-01&checkOut=2019-01-02&capacity=2&priceMin=1000&priceMax=2000
-    + poder registrarse en la plataforma para publicar y reservar
     + poder reservar una propiedad como inquilino post /reservations 
     + poder aceptar o rechazar una reserva como dueno put /reservations/{id}
-    +- poder visualizar todas las reservas de un inquilino get /reservations 
-    +- poder visualizar todas las reservas futuras /reservations?future=true 
+    + poder visualizar todas las reservas de un inquilino get /reservations 
+    + poder visualizar todas las reservas futuras /reservations?future=true 
     + poder visualizar todas las reservas por ciudad /reservations?city=madrid
     + poder visualizar informacion de un dueno /user/{id}
     + poder cancelar una reserva como inquilino put /reservations/{id}

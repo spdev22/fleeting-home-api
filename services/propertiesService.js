@@ -1,10 +1,29 @@
-const usersService = require('./usersService');
 const reservationService = require('./reservationsService');
 const { v4: uuid } = require('uuid');
 const dayjs = require('dayjs');
+const User = require('../models/User');
+const { Errors } = require('../models/Errors/Errors.User')
 const PropertyModel = require('../db/PropertyModel');
+const Property = require('../models/Property');
+const UserModel = require('../db/UserModel');
 
 class PropertiesService {
+
+    async createProperty(createPropertyRequest) {
+
+        // get owner
+        var { ownerId, type, country, city, address, services, capacity, price, checkIn, checkOut } = createPropertyRequest;
+        var owner = await UserModel.getUserById(ownerId);
+
+        if (!(owner instanceof User)) return Errors.User.NotFound();
+
+        // create property
+        const property = new Property(uuid(), owner, type, country, city, address, services, capacity, price, checkIn, checkOut);
+        PropertyModel.createProperty(property);
+
+        return property;
+    }
+
     async getAllProperties() {
         return PropertyModel.getAllProperties();
     };
@@ -12,7 +31,6 @@ class PropertiesService {
     async filterProperties(filters) {
         // filter properties by the filters provided
         const properties = PropertyModel.getAllProperties()
-
 
         return properties.filter(
             property => {
@@ -46,30 +64,11 @@ class PropertiesService {
     }
 
     async getPropertyById(id) {
-        return PropertyModel.getPropertyById(id);
+        const propertySearched = PropertyModel.getPropertyById(id);
+        if (!propertySearched) return Errors.Property.NotFound();
+        return propertySearched;
     }
 
-    async createProperty(anObject) {
-        var { ownerId, type, country, city, address, services, capacity, price, checkIn, checkOut } = anObject;
-        var owner = await usersService.getUserById(ownerId);
-
-        var property = {
-            id: uuid(),
-            owner: owner,
-            type: type,
-            country: country,
-            city: city,
-            address: address,
-            services: services,
-            capacity: capacity,
-            price: price,
-            checkIn: checkIn,
-            checkOut: checkOut,
-        };
-        PropertyModel.createProperty(property);
-
-        return property;
-    }
 }
 
 module.exports = new PropertiesService();

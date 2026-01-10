@@ -7,8 +7,9 @@ var propertiesRouter = require('./v0/routes/propertyRoutes');
 var reservationsRouter = require('./v0/routes/reservationRoutes');
 var usersRouter = require('./v0/routes/userRoutes');
 var authRouter = require('./v0/routes/authRoutes');
+var reviewsRouter = require('./v0/routes/reviewRoutes');
 
-const { verifyIsValidToken, verifyUserIsRegistered } = require('./middlewares/auth/authentication');
+const { verifyToken } = require('./middlewares/auth/authentication');
 
 
 var app = express();
@@ -23,10 +24,10 @@ app.use('/static', express.static(path.join(__dirname, 'public')));
 
 // config app router
 app.use('/properties', propertiesRouter);
-app.use('/reservations', verifyIsValidToken, verifyUserIsRegistered, reservationsRouter);
+app.use('/reservations', verifyToken, reservationsRouter);
 app.use('/users', usersRouter)
 app.use('/auth', authRouter)
-
+app.use('/reviews', reviewsRouter)
 // catch 404 and forward to error handler
 app.use(function (req, res, next) {
   next(createError(404));
